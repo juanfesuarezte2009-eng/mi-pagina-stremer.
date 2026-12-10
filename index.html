@@ -10,14 +10,14 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="NEXO STREAM | Gaming y comunidad">
   <meta property="og:description" content="Mira los directos, descubre clips y únete a la comunidad gamer de NEXO STREAM.">
-  <meta property="og:url" content="https://TU-DOMINIO.vercel.app/">
-  <meta property="og:image" content="https://TU-DOMINIO.vercel.app/og-image.jpg">
+  <meta property="og:url" content="https://mi-pagina-stremer.vercel.app/">
+  <meta property="og:image" content="https://mi-pagina-stremer.vercel.app/og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="canonical" href="https://TU-DOMINIO.vercel.app/">
+  <link rel="canonical" href="https://mi-pagina-stremer.vercel.app/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"WebSite","name":"NEXO STREAM","description":"Gaming, directos y comunidad streamer.","url":"https://TU-DOMINIO.vercel.app/"}
+  {"@context":"https://schema.org","@type":"WebSite","name":"NEXO STREAM","description":"Gaming, directos y comunidad streamer.","url":"https://mi-pagina-stremer.vercel.app/"}
   </script>
 </head>
 <body>
@@ -40,7 +40,7 @@
   </div>
   <div class="hero-art" aria-label="Ilustración gamer decorativa">
     <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-    <div class="screen-card"><div class="screen-top"><span></span><span></span><span></span><b>STREAM / 001</b></div><div class="screen-content"><div class="play">▶</div><div class="screen-lines"><i></i><i></i><i></i></div><small>GAME ON</small></div><div class="screen-bottom"><span>● LIVE SESSION</span><span>00:24:18</span></div></div>
+    <div class="screen-card"><div class="screen-top"><span></span><span></span><span></span><b>STREAM / 001</b></div><div class="screen-content"><button class="play" type="button" data-modal-title="NEXO STREAM" data-modal-message="Este espacio está preparado para mostrar tu transmisión. Cuando tengas tu canal de Twitch, agrega aquí el reproductor o el enlace de tu directo." aria-label="Información del directo">▶</button><div class="screen-lines"><i></i><i></i><i></i></div><small>GAME ON</small></div><div class="screen-bottom"><span>● LIVE SESSION</span><span>00:24:18</span></div></div>
     <div class="float-tag tag-top">LEVEL UP <b>↑</b></div><div class="float-tag tag-bottom">GG WP <b>✦</b></div>
     <div class="hero-number">01<span>/ 05</span></div>
   </div>
@@ -76,13 +76,14 @@
 </section>
 
 <section class="section clips" id="clips"><div class="section-head"><div><div class="section-kicker">04 / LOS MEJORES MOMENTOS</div><h2>CLIPS <span>DESTACADOS</span></h2></div><p>Las jugadas, fails y momentos que merecen repetirse.</p></div>
-  <div class="clip-grid"><a class="clip clip-one" href="#contacto"><span class="clip-play">▶</span><span class="clip-label">MOMENTO ÉPICO / 01</span><b>La jugada inesperada</b></a><a class="clip clip-two" href="#contacto"><span class="clip-play">▶</span><span class="clip-label">MOMENTO RANDOM / 02</span><b>Esto no estaba planeado</b></a><a class="clip clip-three" href="#contacto"><span class="clip-play">▶</span><span class="clip-label">CON LA COMUNIDAD / 03</span><b>Una partida más</b></a></div>
+  <div class="clip-grid"><button class="clip clip-one" type="button" data-modal-title="La jugada inesperada" data-modal-message="Este clip es un espacio de muestra. Cuando tengas un video, reemplaza esta acción por el enlace o reproductor del clip."><span class="clip-play">▶</span><span class="clip-label">MOMENTO ÉPICO / 01</span><b>La jugada inesperada</b></button><button class="clip clip-two" type="button" data-modal-title="Esto no estaba planeado" data-modal-message="Este clip es un espacio de muestra. Agrega aquí el enlace de tu video cuando publiques el clip."><span class="clip-play">▶</span><span class="clip-label">MOMENTO RANDOM / 02</span><b>Esto no estaba planeado</b></button><button class="clip clip-three" type="button" data-modal-title="Una partida más" data-modal-message="Este clip es un espacio de muestra. Puedes sustituirlo por un video real de tus partidas."><span class="clip-play">▶</span><span class="clip-label">CON LA COMUNIDAD / 03</span><b>Una partida más</b></button></div>
 </section>
 
 <section class="community section"><div class="community-box"><div class="section-kicker">05 / TU LUGAR ESTÁ AQUÍ</div><h2>LA COMUNIDAD<br><span>HACE EL STREAM.</span></h2><p>Un buen directo se disfruta más cuando estás ahí. Súmate a las próximas partidas y comparte la experiencia.</p><a class="btn btn-light" href="#contacto">Quiero unirme ↗</a><div class="community-symbol">N</div></div></section>
 
 <section class="section contact" id="contacto"><div><div class="section-kicker">06 / CONECTEMOS</div><h2>¿LISTO PARA<br><span>EL PRÓXIMO LIVE?</span></h2><p class="muted">Sigue el canal y entérate de los próximos directos.</p></div><div class="social-links"><a href="https://www.twitch.tv/" target="_blank" rel="noopener">Twitch <span>↗</span></a><a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube <span>↗</span></a><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram <span>↗</span></a></div></section>
 </main>
+<div class="site-modal" id="siteModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-panel"><button class="modal-close" id="modalClose" type="button" aria-label="Cerrar">×</button><div class="section-kicker">NEXO STREAM / INFO</div><h2 id="modalTitle">NEXO STREAM</h2><p id="modalMessage">Contenido del canal.</p><button class="btn btn-primary" id="modalOk" type="button">Entendido</button></div></div>
 <footer><a class="brand" href="#inicio"><span class="brand-mark">N</span>NEXO<span>STREAM</span></a><p>© <span id="year"></span> NEXO STREAM · Hecho para jugar y compartir.</p><a href="#inicio" class="back-top">VOLVER ARRIBA ↑</a></footer>
 <script src="script.js"></script>
 </body></html>
